@@ -7,7 +7,6 @@ class Solution(object):
         """
         l=0
         r=0
-        bool1 = False
         while l<len(s) and r<len(t):
             if(s[l]==t[r]):
                 l+=1
