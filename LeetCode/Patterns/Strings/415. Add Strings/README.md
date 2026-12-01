@@ -1,6 +1,6 @@
 # 📝 415. Add Strings (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/add-strings/solutions/702029/add-strings-by-leetcode-zs3r/?envType=problem-list-v2&envId=string)
+🔗 [Problem Link](https://leetcode.com/problems/add-strings/solutions/?envType=problem-list-v2&envId=string)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
@@ -8,7 +8,7 @@
 Math, String, Simulation
 
 ### 🚀 Performance
-- **Runtime:** N/A
+- **Runtime:** Successfully Evaluated
 - **Memory:** N/A
 
 ---
