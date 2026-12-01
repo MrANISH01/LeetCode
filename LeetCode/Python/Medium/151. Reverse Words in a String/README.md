@@ -1,6 +1,6 @@
 # 📝 151. Reverse Words in a String (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/reverse-words-in-a-string/?envType=problem-list-v2&envId=string)
+🔗 [Problem Link](https://leetcode.com/problems/reverse-words-in-a-string/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
@@ -8,8 +8,8 @@
 Two Pointers, String
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 0 ms
+- **Memory:** 19.2 MB
 
 ---
 
@@ -23,7 +23,7 @@ Return  *a string of the words in reverse order concatenated by a single space.*
 
 **Note**  that  `s`  may contain leading or trailing spaces or multiple spaces between two words. The returned string should only have a single space separating the words. Do not include any extra spaces.
 
-OriginalPython3 **Example 1:**
+**Example 1:**
 
 ```
 Input: s = "the sky is blue"

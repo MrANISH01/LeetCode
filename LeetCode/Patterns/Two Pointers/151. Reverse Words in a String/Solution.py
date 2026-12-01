@@ -4,7 +4,6 @@ class Solution:
         n = len(words)
         l=0
         r=n-1
-        res=""
         while l<r:
             words[l],words[r] = words[r],words[l]
             l+=1
