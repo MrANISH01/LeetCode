@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 16 / 238 (6.7%)
+- **Completed:** 17 / 238 (7.1%)
 
 ---
 
@@ -204,7 +204,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Consistent Strings
 - [ ] Base 7
 - [ ] Convert to Hexadecimal
-- [ ] Add Strings
+- [x] [Add Strings](./Python/Easy/415. Add Strings/)
 - [ ] Binary Addition
 - [ ] Excel Sheet Column Number
 - [ ] Excel Sheet Column Title
