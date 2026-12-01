@@ -10,10 +10,15 @@ class Solution:
         for ch in num2:
             digit = ord(ch)-ord('0')
             b = b*10+digit
+        print(a)
+        print(b)
+
 
         c=a+b
-        return res + str(c)
+        print(c)
         
+        return str(c)
+
 
             
 
