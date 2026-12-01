@@ -1,6 +1,6 @@
 # 📝 415. Add Strings (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/add-strings)
+🔗 [Problem Link](https://leetcode.com/problems/add-strings/?envType=problem-list-v2&envId=string)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
