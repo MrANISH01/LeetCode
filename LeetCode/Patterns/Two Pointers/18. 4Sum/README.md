@@ -2,7 +2,7 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/4sum/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Plaintext-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
 ### 💡 Tags
 Array, Two Pointers, Sorting
@@ -26,7 +26,7 @@ Given an array  `nums`  of  `n`  integers, return  *an array of all the  **uniqu
 
 You may return the answer in  **any order** .
 
-OriginalPython3 **Example 1:**
+**Example 1:**
 
 ```
 Input: nums = [1,0,-1,0,-2,2], target = 0

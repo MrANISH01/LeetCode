@@ -28,7 +28,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Majority Element II
 - [ ] Unique Paths
 - [x] [Two Sum](./Python/Easy/1. Two Sum/)
-- [x] [4Sum](./Plaintext/Medium/18. 4Sum/)
+- [x] [4Sum](./Python/Medium/18. 4Sum/)
 - [ ] Longest Consecutive Sequence
 - [ ] Longest Substring Without Repeating Characters
 
