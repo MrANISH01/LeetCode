@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 19 / 238 (8.0%)
+- **Completed:** 20 / 238 (8.4%)
 
 ---
 
@@ -295,7 +295,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Basic Calculator
 - [ ] Basic Calculator II
 - [ ] Backspace String Compare
-- [ ] Baseball Game
+- [x] [Baseball Game](./Python/Easy/682. Baseball Game/)
 - [ ] Longest Valid Parentheses
 - [ ] Valid Parentheses
 - [ ] Decode String
