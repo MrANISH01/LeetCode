@@ -1,6 +1,6 @@
 # 📝 1011. Capacity To Ship Packages Within D Days (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/)
+🔗 [Problem Link](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
