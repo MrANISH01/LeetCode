@@ -1,31 +1,18 @@
 class Solution:
     def shipWithinDays(self, weights: list[int], days: int) -> int:
-        n =len(weights)
         low = max(weights)
         high = sum(weights)
-        ans = 0
-        while low <= high:
+        while low < high:
             mid = (low+high)//2
 
             least_capacity = self.canship(weights,days,mid)
 
             if least_capacity:
-                ans = mid
-                high = mid -1
-                continue
+                high = mid 
 
             else:
                 low = mid + 1
-                continue
-        return ans
-
-
-
-            
-
-
-
-
+        return low
     def canship(self,weights,days,capacity):
         n = len(weights)
         days_needed = 1
