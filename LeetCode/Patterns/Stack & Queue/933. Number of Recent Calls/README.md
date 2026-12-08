@@ -1,6 +1,6 @@
 # 📝 933. Number of Recent Calls (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/number-of-recent-calls/)
+🔗 [Problem Link](https://leetcode.com/problems/number-of-recent-calls)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
