@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 23 / 238 (9.7%)
+- **Completed:** 24 / 238 (10.1%)
 
 ---
 
@@ -223,7 +223,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Robot Return to Origin
 - [ ] Remove Stars From String
 - [ ] Replace Characters
-- [ ] Clear Digits
+- [x] [Clear Digits](./Python/Easy/Clear Digits/)
 - [ ] Vowel-less Game
 - [ ] Chessboard Square Color
 - [ ] Number
