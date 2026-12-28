@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 9 / 150 (6.0%)
+- **Completed:** 10 / 150 (6.7%)
 
 ---
 
@@ -38,7 +38,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 ### 📂 Stack
 - [x] [Valid Parentheses](./Python/Easy/20. Valid Parentheses/)
 - [ ] Min Stack
-- [ ] Evaluate Reverse Polish Notation
+- [x] [Evaluate Reverse Polish Notation](./Python/Medium/150. Evaluate Reverse Polish Notation/)
 - [ ] Generate Parentheses
 - [ ] Daily Temperatures
 - [ ] Car Fleet
