@@ -4,7 +4,7 @@ class Solution:
         stack=[]
 
         for ch in s:
-            if ch=='#':
+            if stach=='#':
                 stack1.pop()
             else:
                 stack1.append(ch)
