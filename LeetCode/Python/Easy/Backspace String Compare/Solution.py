@@ -5,6 +5,7 @@ class Solution:
 
         for ch in s:
             if ch=='#':
+                if 
                 stack1.pop()
             else:
                 stack1.append(ch)
