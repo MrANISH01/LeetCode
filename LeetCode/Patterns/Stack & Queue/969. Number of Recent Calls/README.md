@@ -8,8 +8,8 @@
 Design, Queue, Data Stream
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 96 ms
+- **Memory:** 24.8 MB
 
 ---
 
