@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 16 / 65 (24.6%)
+- **Completed:** 17 / 65 (26.2%)
 
 ---
 
@@ -95,7 +95,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [ ] Next Greater Element I
 - [ ] Next Greater Element II
 - [x] [Daily Temperatures](./Python/Medium/739. Daily Temperatures/)
-- [ ] Final Prices With a Special Discount in a Shop
+- [x] [Final Prices With a Special Discount in a Shop](./Python/Easy/Final Prices With a Special Discount in a Shop/)
 - [ ] 132 Pattern
 - [ ] Largest Rectangle in Histogram
 - [ ] Trapping Rain Water
