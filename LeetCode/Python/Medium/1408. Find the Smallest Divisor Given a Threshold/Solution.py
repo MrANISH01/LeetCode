@@ -14,6 +14,8 @@ class Solution:
         n = len(nums)
         low = 1
         high = maxele
+        if n > threshold:
+            return -1
         while (low<=high):
             mid = (low+high)//2
 
